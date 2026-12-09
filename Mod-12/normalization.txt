@@ -1,0 +1,8 @@
+anomalies , repetation, normalization 
+
+
+normal form :
+0NF (zero normal form)
+1NF
+2NF
+3NF 
