@@ -1,6 +1,4 @@
 -- create table 
-
-
 create table employee (
   id serial,
   name varchar(100),
@@ -80,11 +78,6 @@ select * from students where first_name like '%a_';
 
 -- like case sensitive Ilike case-insensitive 
 
-
-
-
-
-
 -- not operator and function(scaler)
 select first_name, dob, age from students where not country = 'Bangladesh'
 
@@ -92,8 +85,12 @@ select upper(first_name) as first_name_as_upper from students;
 select lower(first_name) as first_name_as_upper from students;
 select concat(first_name,last_name) as "Full Name", age, country from students;
 
-
-
-
-
+-- aggregate function 
+-- avg, max, min, sum, count 
+select avg(age) as age_avarage from students;
+select max(age) from students;
+select min(age) from students;
+select sum(age) from students;
+select count(first_name) from students;
+select count(*) from students;
 
