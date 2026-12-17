@@ -39,7 +39,27 @@ alter table employee alter column email drop not null;
 
 -- distinct 
 
-select country from students;
+select distinct country from students;
+
+
+-- filtering 
+select first_name, age, country, course from students where country = 'Thailand';
+
+-- or operator 
+select * from students where country = 'Nepal' or country = 'Bangladesh';
+
+--multiple condition
+select * from students where grade = 'A' or grade= 'B' and (course = 'Mathematics' or course= 'Physics');
+
+-- condition (and)
+select * from students where country = 'Nepal' and age = 21;
+
+-- condition operators
+-- greater than , equal operator 
+select * from students 
+where age >= 20;
+
+
 
 
 
