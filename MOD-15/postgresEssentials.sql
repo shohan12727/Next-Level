@@ -12,6 +12,13 @@ select * from students limit 5 offset 5 * 0;
 select * from students limit 5 offset 5 * 1;
 select * from students limit 5 offset 5 * 2;
 
--- update and delete
+-- update 
+update students set email = 'default@gmail.com' where email is null;
+update students set email = 'default@gmail.com' where email like 'a%';
+
+--about delete 
+delete * from students where  grade = 'c' ;
+delete from students where age > 20 and grade = 'B+';
+
 
 
