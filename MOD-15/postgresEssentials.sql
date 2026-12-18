@@ -20,5 +20,21 @@ update students set email = 'default@gmail.com' where email like 'a%';
 delete * from students where  grade = 'c' ;
 delete from students where age > 20 and grade = 'B+';
 
+-- group by 
+select * from students group by country 
+select grade, count(*) from students group by grade;
+
+-- foreign key (makes relation between two table)
+create table users(
+  id serial primary key,
+  username varchar(25) not null
+)
+create table posts(
+    id serial primary key,
+    title text not null,
+    user_id int references "users"(id)
+)
+
+
 
 
