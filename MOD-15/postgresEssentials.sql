@@ -35,6 +35,15 @@ create table posts(
     user_id int references "users"(id)
 )
 
+-- join (inner join, outer join, left join, right join, full join)
+select title, username from posts join users
+ on posts.user_id = users.id;
+-- (context pass)
+select posts.id, title, username from posts join
+ users on posts.user_id = users.id; 
+
+
+
 
 
 
