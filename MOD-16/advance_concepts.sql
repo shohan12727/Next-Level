@@ -16,3 +16,18 @@ where salary = (
     where department = 'HR'
 )
 
+-- function 
+create function emp_count()
+returns int
+language sql
+as 
+$$
+ select count(*) from employees
+$$
+
+select emp_count()
+
+
+-- procedure 
+
+
