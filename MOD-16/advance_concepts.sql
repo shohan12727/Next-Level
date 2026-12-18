@@ -61,3 +61,43 @@ $$
 
 call increase_low_salary('HR')
 
+
+
+-- Trigger  (event listener)
+
+create table employee_logs(
+    id serial primary key,
+    emp_name varchar(100),
+    action varchar(20),
+    action_name timestamp default now() 
+)
+
+create trigger save_employee_delete_logs
+after delete 
+on employees 
+for each row 
+execute function log_employee_deletion()
+
+create function log_employee_deletion
+return trigger 
+language plpgsql
+as 
+$$
+begin 
+3
+    insert into employee_logs (emp_name, action) values (old.name, 'delete');
+    return old;
+
+end;
+$$
+
+
+-- indexing 
+
+
+EXPLAIN ANALYZE 
+select * from users where email = 'djfsdfj@gmail.com'
+
+create index idx_users.email
+on users(email);
+
