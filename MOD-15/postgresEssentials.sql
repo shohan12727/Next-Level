@@ -46,4 +46,3 @@ select posts.id, title, username from posts join
 
 
 
-
