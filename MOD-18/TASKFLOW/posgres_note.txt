@@ -1,0 +1,4 @@
+psql -U postgres  (for initializing postgres)
+
+CREATE DATABASE taskflow;
+

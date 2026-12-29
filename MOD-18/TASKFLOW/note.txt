@@ -1,0 +1,9 @@
+bun add -D drizzle-orm@rc
+
+
+bun add pg
+
+bun add -d -E drizzle-kit@rc
+
+bun add -d @types/pg
+
