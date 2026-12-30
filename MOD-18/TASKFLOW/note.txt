@@ -7,3 +7,8 @@ bun add -d -E drizzle-kit@rc
 
 bun add -d @types/pg
 
+
+bun run db:generate
+bun run db:migrate
+
+bunx drizzle-kit studio
